@@ -1,0 +1,8 @@
+SCATTERGORIES LIVE — prototipo de aula
+1. Firebase: Authentication > Sign-in method > Anónimo habilitado.
+2. Realtime Database > Datos: copia la URL exacta de la base. En index.html, sustituye databaseURL si no coincide con la URL europea incluida.
+3. Realtime Database > Reglas: pega database.rules.json y publica. Solo para un proyecto dedicado a este juego.
+4. GitHub: crea un repositorio público, sube index.html y clasico.html a la raíz. Settings > Pages > Deploy from a branch > main / (root) > Save.
+5. Abre la URL de Pages en dos navegadores o perfiles distintos (no dos pestañas del mismo perfil, ya que comparten identidad anónima). Crea partida y entra con un alias. Comprueba envío, cierre de tiempo y clasificación.
+6. Si Authentication muestra unauthorized-domain, añade el dominio de GitHub Pages en Authentication > Settings > Authorized domains.
+7. Cierra la partida con el botón Cerrar partida para borrar datos. No usar nombres completos ni datos personales. No se ha realizado una prueba real de conexión ni una auditoría de seguridad. El código de sala es un identificador de acceso, no una autenticación robusta. No usar para evaluaciones sensibles.
